@@ -1,0 +1,23 @@
+{
+  "nombre": "pipelinek-saga",
+  "ruta": "20-kotlin/pipelinek/pipelinek-saga",
+  "bucket": "20-kotlin",
+  "familia": "pipelinek",
+  "tipo": "ci-cd",
+  "lenguaje_principal": "kotlin",
+  "lenguajes": {
+    "kotlin": 10,
+    "markdown": 1
+  },
+  "es_git": true,
+  "git": {
+    "tipo": "repo",
+    "rama": "main",
+    "head": "f5a85687518a644b7d1baf69fc8b05a28901aa78",
+    "remoto": "https://github.com/Rubentxu/pipelinek-saga.git",
+    "ficheros_sin_commitear": 0
+  },
+  "origen": "/var/home/rubentxu/Proyectos/kotlin/pipelinek-saga-workspace/pipelinek-saga",
+  "bytes": 304375,
+  "ficheros": 179
+}
